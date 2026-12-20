@@ -59,7 +59,7 @@ b { font-weight: 600; }
 .menu a.active { color: var(--accent); border-left-color: var(--accent); background: var(--accent-soft); }
 
 /* ---------- Content ---------- */
-.content { max-width: 860px; padding: 40px 56px 0; }
+.content { width: 100%; max-width: 1240px; margin: 0 auto; padding: 40px clamp(24px, 4vw, 64px) 0; }
 section { padding: 22px 0 18px; scroll-margin-top: 10px; }
 section h2 {
   font-size: 1.65rem; font-weight: 700; color: var(--accent);
@@ -119,7 +119,7 @@ section p { margin: 0 0 12px; }
 .item ul { margin: 6px 0 0; padding-left: 18px; font-size: .92rem; }
 
 /* ---------- Projects ---------- */
-.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
 .proj {
   display: block; color: var(--ink); padding: 14px 16px;
   border: 1px solid var(--line); border-radius: 6px; border-top: 3px solid var(--accent);
